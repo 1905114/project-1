@@ -1,0 +1,2 @@
+"export interface Service {\n  title: string;\n  slug: string;\n  description: string;\n  price: string;\n  imageSrc: string;\n  mostPopular: boolean;\n  features?: string[];\n  imageClassName?: string;\n  fullDescription?: string;\n  aboutPractice?: strin
+<truncated 23259 bytes>
